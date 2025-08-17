@@ -1,0 +1,16 @@
+{
+  "session_info": {
+    "timestamp": "2025-07-31T11:25:56.881317",
+    "hash_value": "5ebe2294ecd0e0f08eab7690d2a6ee69",
+    "hash_type": "md5",
+    "wordlist_path": "sample_wordlist.txt",
+    "max_workers": 4,
+    "rainbow_table_used": false
+  },
+  "results": {
+    "password_found": true,
+    "cracked_password": "secret",
+    "time_taken_seconds": 0.012511014938354492,
+    "hash_type": "md5"
+  }
+}
